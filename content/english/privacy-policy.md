@@ -1,11 +1,11 @@
 ---
 title: "Privacy Policy"
-description: "How BizKite LLC handles information on this website and in its own books."
+description: "How BizKite LLC handles personal information, including information used for SMS customer care."
 layout: "regular"
 draft: false
 ---
 
-Effective November 18, 2026.
+Effective December 7, 2026.
 
 BizKite LLC is a one-person practice operated by Mark Stouffer. This policy describes the information that practice handles. The contact for privacy questions is [mark@bizkite.net](mailto:mark@bizkite.net).
 
@@ -14,6 +14,16 @@ BizKite LLC is a one-person practice operated by Mark Stouffer. This policy desc
 bizkite.net is a static website hosted on GitHub Pages. It has no accounts, no shopping cart, and no comment system. BizKite does not run analytics or advertising on it, and it does not sell personal information.
 
 Visiting the site does not create a BizKite customer record. GitHub, as the host, receives the usual connection data for a web request, including the IP address, as described in GitHub's own privacy statement.
+
+### SMS customer care
+
+When you text BizKite LLC, we receive your mobile phone number, the contents of your message, and related message details such as the time of the message. We use this information to read and respond to the inquiry you sent, manage our business relationship, and keep business correspondence records. We do not send promotional or unsolicited text messages.
+
+Twilio processes SMS information on BizKite's behalf to provide message delivery and related service features. Mobile information and SMS opt-in data are not shared with third parties or affiliates for marketing or promotional purposes.
+
+We do not sell or share your SMS opt-in data or personal information with third parties for marketing purposes.
+
+SMS conversations may be retained with other business correspondence and records. For questions about your information, contact [mark@bizkite.net](mailto:mark@bizkite.net).
 
 ### Bookkeeping and bank connections
 
