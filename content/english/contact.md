@@ -26,4 +26,4 @@ services:
 ---
 
 ## Contact **Us**
-Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat sed.
+For customer-care by text, text BizKite LLC at the business number. If you would like a reply by SMS, complete the [SMS consent form](/sms-consent/) first. We reply only after your consent is recorded.

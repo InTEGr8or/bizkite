@@ -9,7 +9,9 @@ Effective December 7, 2026.
 
 ## SMS Terms
 
-BizKite LLC uses SMS to respond to people who contact BizKite by text message. Replies are limited to the inquiry or conversation started by the person texting us. BizKite does not send promotional or unsolicited text messages.
+BizKite LLC uses SMS for customer-care replies about inquiries people initiate by texting BizKite. To receive a reply, visit the [SMS consent form](/sms-consent/), enter your mobile number, and check the separate, unchecked SMS consent box. We send customer-care replies only after the form submission has been recorded. BizKite does not send promotional or unrelated messages through this program.
+
+The SMS consent form is available at [bizkite.net/sms-consent](https://bizkite.net/sms-consent/). Consent is not a condition of purchase.
 
 Message frequency varies based on the conversation. Message and data rates may apply.
 

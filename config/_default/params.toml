@@ -19,6 +19,7 @@ mainSections = ["blog"]
 image_gallery = true
 # contact form action
 contact_form_action = "#" # contact form works with [https://airform.io/] or [https://formspree.io]
+sms_consent_endpoint = "https://k4w4s3hjg3zs7vteq2e3uvjyze0mekzh.lambda-url.us-east-1.on.aws/"
 # google tag manager, see https://developers.google.com/tag-manager/
 google_tag_manager = "" # example: G-XXXXXXXXXX
 google_adsense = ""     # example: ca-pub-xxxxxxxxxxxxxxxx

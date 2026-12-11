@@ -1,0 +1,44 @@
+{{- $endpoint := site.Params.sms_consent_endpoint | default "" -}}
+<div class="sms-consent-panel">
+  <form id="sms-consent-form" data-endpoint="{{ $endpoint }}" novalidate>
+    <div class="form-group mb-20">
+      <label for="sms-consent-phone">Mobile phone number</label>
+      <input class="form-control shadow-none" id="sms-consent-phone" name="phone"
+        type="tel" inputmode="tel" autocomplete="tel" placeholder="(555) 555-5555"
+        maxlength="40" required aria-describedby="sms-consent-phone-help">
+      <small id="sms-consent-phone-help">U.S. mobile numbers only.</small>
+    </div>
+
+    <div class="form-group mb-20">
+      <input id="sms-consent-checkbox" name="consent" type="checkbox" required>
+      <label for="sms-consent-checkbox">
+        I agree to receive SMS replies from BizKite LLC about my customer-care inquiry.
+        Message frequency varies. Message and data rates may apply. Reply STOP to opt
+        out or HELP for help. Consent is not a condition of purchase.
+      </label>
+    </div>
+
+    <p>
+      This form only opts you in to customer-care replies about your inquiry. It does
+      not sign you up for marketing messages. See our
+      <a href="{{ "/privacy-policy/" | relURL }}">Privacy Policy</a> and
+      <a href="{{ "/terms-conditions/" | relURL }}">Terms &amp; Conditions</a>.
+    </p>
+
+    <div class="sms-consent-honeypot" aria-hidden="true">
+      <label for="sms-consent-website">Leave this field blank</label>
+      <input id="sms-consent-website" name="website" type="text" tabindex="-1" autocomplete="off">
+    </div>
+
+    <button id="sms-consent-submit" class="btn btn-primary" type="submit">
+      Agree and submit SMS consent
+    </button>
+    <p id="sms-consent-status" class="mt-20" role="status" aria-live="polite"></p>
+  </form>
+</div>
+<style>
+  .sms-consent-honeypot { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+  #sms-consent-checkbox { margin-right: .5rem; }
+  #sms-consent-form label { display: inline; }
+</style>
+<script src="{{ "js/sms-consent.js" | relURL }}" defer></script>

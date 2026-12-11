@@ -11,13 +11,15 @@ BizKite LLC is a one-person practice operated by Mark Stouffer. This policy desc
 
 ### This website
 
-bizkite.net is a static website hosted on GitHub Pages. It has no accounts, no shopping cart, and no comment system. BizKite does not run analytics or advertising on it, and it does not sell personal information.
+bizkite.net is a static website hosted on GitHub Pages. It has no accounts, no shopping cart, and no comment system. BizKite does not run analytics or advertising on it, and it does not sell personal information. Merely visiting the site does not create a BizKite customer record.
+
+If you submit the SMS consent form, BizKite collects your mobile number, your affirmative SMS consent, the time of submission, and the version of the consent language shown. The information is stored in BizKite's private CoCli data storage and used to record and honor your choice about customer-care texts. It is not used for marketing. AWS provides the underlying storage service for this record.
 
 Visiting the site does not create a BizKite customer record. GitHub, as the host, receives the usual connection data for a web request, including the IP address, as described in GitHub's own privacy statement.
 
 ### SMS customer care
 
-When you text BizKite LLC, we receive your mobile phone number, the contents of your message, and related message details such as the time of the message. We use this information to read and respond to the inquiry you sent, manage our business relationship, and keep business correspondence records. We do not send promotional or unsolicited text messages.
+When you text BizKite LLC, we receive your mobile phone number, the contents of your message, and related message details such as the time of the message. We use this information to read and respond to the inquiry you sent, manage our business relationship, and keep business correspondence records. Before sending a customer-care reply, we require you to opt in through the SMS consent form. We do not send promotional or unsolicited text messages.
 
 Twilio processes SMS information on BizKite's behalf to provide message delivery and related service features. Mobile information and SMS opt-in data are not shared with third parties or affiliates for marketing or promotional purposes.
 
