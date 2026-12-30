@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" role="img" aria-label="BizKite">
   <title>BizKite</title>
-  <desc>Square BizKite mark. BIZ and KITE are the same letter height. BIZ keeps its width and is scaled on Y only. Both are outlined Arial Bold with sharp corners and open letter spacing, stroked in the same blue so they stay heavy without a live font. The kite and string sit behind the words. The string runs to the left edge, and its arrow tip meets the kite where the spars cross.</desc>
+  <desc>Square BizKite mark. BIZ and KITE are the same letter height. BIZ keeps its width and is scaled on Y only. Both are outlined Arial Bold with sharp corners and open letter spacing, stroked in the same blue so they stay heavy without a live font. The kite, its white keel, and the string sit behind the words. The string meets the left edge on a 5 degree climb, and its arrow tip meets the kite where the spars cross.</desc>
   <defs>
     <linearGradient id="skyFill" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#0092b7"/>
@@ -16,6 +16,10 @@
       <stop offset="0.57" stop-color="#ad8c00"/>
       <stop offset="1" stop-color="#898500"/>
     </linearGradient>
+    <linearGradient id="keelFill" gradientUnits="userSpaceOnUse" x1="485.02" y1="481.93" x2="499.24" y2="479.72">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#b3b3b3"/>
+    </linearGradient>
   </defs>
   <rect id="sky" width="1000" height="1000" fill="url(#skyFill)"/>
   <g id="kite-and-string" transform="translate(0 48)">
@@ -23,10 +27,10 @@
     <path id="kite-body" d="M475.11,225.11 L223.20,491.66 L541.83,876.07 L816.37,440.95 Z" fill="url(#kiteFill)" stroke="url(#edge)" stroke-width="15"/>
     <path id="kite-cross" d="M224.40,491.66 L816.37,440.95" stroke="url(#edge)" stroke-width="12"/>
     <path id="kite-spine" d="M475.11,225.11 L541.83,876.07" stroke="#fff6d0" stroke-width="7"/>
-    <path id="kite-glint" d="M475.11,225.11 L503.13,498.51" stroke="#ffffff" stroke-width="10"/>
+    <path id="kite-keel" d="M490.38,363.21 L481.33,482.30 L510.87,571.30 Z" fill="url(#keelFill)" stroke="none"/>
   </g>
   <g id="string" fill="#05c400" stroke="#05c400" stroke-linejoin="miter" stroke-linecap="butt">
-    <path id="string-line" d="M495.43,489.52 L492.15,504.96 L476.48,504.96 L459.09,552.04 L444.52,546.46 L426.04,721.81 L409.78,711.73 L345.36,795.22 L316.21,775.02 L156.52,812.02 L52.32,820.42 L0.00,820.42" fill="none" stroke-width="13"/>
+    <path id="string-line" d="M495.43,489.52 L492.15,504.96 L476.48,504.96 L459.09,552.04 L444.52,546.46 L426.04,721.81 L409.78,711.73 L345.36,795.22 L316.21,775.02 L156.52,812.02 L0.00,825.71" fill="none" stroke-width="13"/>
     <path id="string-arrow" d="M500.01,468.05 L508.14,491.20 L482.72,487.84 Z"/>
   </g>
   </g>
