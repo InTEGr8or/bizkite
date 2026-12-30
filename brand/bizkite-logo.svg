@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" role="img" aria-label="BizKite">
   <title>BizKite</title>
-  <desc>Square BizKite mark. BIZ and KITE are the same letter height. BIZ keeps its width and is scaled on Y only. Both are outlined Arial Bold with sharp corners and open letter spacing, stroked in the same blue so they stay heavy without a live font. The kite, its white keel, and the string sit behind the words. The string meets the left edge on a 5 degree climb, and its arrow tip meets the kite where the spars cross.</desc>
+  <desc>Square BizKite mark. BIZ and KITE are the same letter height. BIZ keeps its width and is scaled on Y only. Both are outlined Arial Bold with sharp corners and open letter spacing, stroked in the same blue so they stay heavy without a live font. The kite, its white keel, and the string sit behind the words. The string meets the left edge on a 15 degree climb, and its arrow tip meets the left vertex of the keel.</desc>
   <defs>
     <linearGradient id="skyFill" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#0092b7"/>
@@ -30,8 +30,8 @@
     <path id="kite-keel" d="M490.38,363.21 L481.33,482.30 L510.87,571.30 Z" fill="url(#keelFill)" stroke="none"/>
   </g>
   <g id="string" fill="#05c400" stroke="#05c400" stroke-linejoin="miter" stroke-linecap="butt">
-    <path id="string-line" d="M495.43,489.52 L492.15,504.96 L476.48,504.96 L459.09,552.04 L444.52,546.46 L426.04,721.81 L409.78,711.73 L345.36,795.22 L316.21,775.02 L156.52,812.02 L0.00,825.71" fill="none" stroke-width="13"/>
-    <path id="string-arrow" d="M500.01,468.05 L508.14,491.20 L482.72,487.84 Z"/>
+    <path id="string-line" d="M476.75,503.77 L473.47,519.21 L457.80,519.21 L440.41,566.29 L425.84,560.71 L426.04,721.81 L409.78,711.73 L345.36,795.22 L316.21,775.02 L156.52,812.02 L0.00,853.96" fill="none" stroke-width="13"/>
+    <path id="string-arrow" d="M481.33,482.30 L489.46,505.45 L464.04,502.09 Z"/>
   </g>
   </g>
   <g id="wordmark" fill="#11549e" stroke="#11549e" stroke-linejoin="miter" stroke-linecap="butt" stroke-miterlimit="8" opacity="0.8">
