@@ -5,7 +5,7 @@ layout: "regular"
 draft: false
 ---
 
-The square BizKite mark uses **Arial Bold**, the same typeface as the original Affinity logo. The letters are outlines of that face, with a same-color stroke so they read heavier than Arial Bold alone. The wordmark is set at 80% opacity. BIZ and KITE are the same letter height.
+The square BizKite mark uses **Arial Bold**, the same typeface as the original Affinity logo. The letters are outlines of that face, with a same-color stroke so they read heavier than Arial Bold alone. The wordmark is set at 80% opacity. B and K are the same letter height. The other letters are small caps, 85% of that height.
 
 <img src="/brand/bizkite-logo.png" alt="BizKite logo" width="420">
 

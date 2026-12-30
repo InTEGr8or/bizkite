@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" role="img" aria-label="BizKite">
   <title>BizKite</title>
-  <desc>Square BizKite mark. BIZ and KITE are the same letter height. BIZ keeps its width and is scaled on Y only. Both are outlined Arial Bold with sharp corners and open letter spacing, stroked in the same blue so they stay heavy without a live font. The kite, its white keel, and the string sit behind the words. The string meets the left edge on a 15 degree climb, and its arrow tip meets the left vertex of the keel.</desc>
+  <desc>Square BizKite mark. B and K are the same letter height. BIZ keeps its width and is scaled on Y only. I, Z, I, T, and E are small caps, scaled to 85% of that height on Y only, from the baseline. Both are outlined Arial Bold with sharp corners and open letter spacing, stroked in the same blue so they stay heavy without a live font. The kite, its white keel, and the string sit behind the words. The string meets the left edge on a 15 degree climb, and its arrow tip meets the left vertex of the keel.</desc>
   <defs>
     <linearGradient id="skyFill" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#0092b7"/>
@@ -35,7 +35,20 @@
   </g>
   </g>
   <g id="wordmark" fill="#11549e" stroke="#11549e" stroke-linejoin="miter" stroke-linecap="butt" stroke-miterlimit="8" opacity="0.8">
-    <path id="biz" transform="translate(0 28) scale(1 0.707144) translate(0 -28)" d="M54.36,57.36L207.13,57.36Q252.48,57.36 274.77,61.14Q297.06,64.92 314.66,76.91Q332.25,88.91 343.98,108.85Q355.72,128.79 355.72,153.56Q355.72,180.41 341.25,202.83Q326.78,225.24 302.01,236.45Q336.95,246.62 355.72,271.13Q374.48,295.63 374.48,328.74Q374.48,354.81 362.36,379.44Q350.24,404.07 329.26,418.80Q308.27,433.53 277.51,436.92Q258.22,439.01 184.45,439.53L54.36,439.53ZM131.53,120.97L131.53,209.34L182.10,209.34Q227.20,209.34 238.15,208.04Q257.96,205.69 269.30,194.35Q280.64,183.01 280.64,164.51Q280.64,146.78 270.86,135.70Q261.09,124.62 241.80,122.27Q230.33,120.97 175.84,120.97ZM131.53,272.95L131.53,375.14L202.95,375.14Q244.66,375.14 255.87,372.79Q273.08,369.66 283.90,357.54Q294.72,345.42 294.72,325.09Q294.72,307.88 286.37,295.89Q278.03,283.90 262.26,278.42Q246.49,272.95 193.83,272.95ZM477.45,439.53L477.45,57.36L554.61,57.36L554.61,439.53ZM635.16,439.53L635.16,369.92L835.89,122.01L657.84,122.01L657.84,57.36L937.56,57.36L937.56,117.32L728.23,375.14L945.64,375.14L945.64,439.53Z" stroke-width="58.73"/>
-    <path id="kite-word" d="M45.77,957.23L45.77,686.98L100.33,686.98L100.33,806.99L210.58,686.98L283.95,686.98L182.19,792.24L289.48,957.23L218.87,957.23L144.58,830.40L100.33,875.57L100.33,957.23ZM347.85,957.23L347.85,686.98L402.42,686.98L402.42,957.23ZM547.07,957.23L547.07,732.69L466.88,732.69L466.88,686.98L681.65,686.98L681.65,732.69L601.64,732.69L601.64,957.23ZM748.68,957.23L748.68,686.98L949.07,686.98L949.07,732.69L803.25,732.69L803.25,792.61L938.93,792.61L938.93,838.14L803.25,838.14L803.25,911.70L954.23,911.70L954.23,957.23Z" stroke-width="41.53"/>
+    <g id="biz" transform="translate(0 28) scale(1 0.707144) translate(0 -28)" stroke-width="58.73">
+      <path id="biz-b" d="M54.36,57.36L207.13,57.36Q252.48,57.36 274.77,61.14Q297.06,64.92 314.66,76.91Q332.25,88.91 343.98,108.85Q355.72,128.79 355.72,153.56Q355.72,180.41 341.25,202.83Q326.78,225.24 302.01,236.45Q336.95,246.62 355.72,271.13Q374.48,295.63 374.48,328.74Q374.48,354.81 362.36,379.44Q350.24,404.07 329.26,418.80Q308.27,433.53 277.51,436.92Q258.22,439.01 184.45,439.53L54.36,439.53ZM131.53,120.97L131.53,209.34L182.10,209.34Q227.20,209.34 238.15,208.04Q257.96,205.69 269.30,194.35Q280.64,183.01 280.64,164.51Q280.64,146.78 270.86,135.70Q261.09,124.62 241.80,122.27Q230.33,120.97 175.84,120.97ZM131.53,272.95L131.53,375.14L202.95,375.14Q244.66,375.14 255.87,372.79Q273.08,369.66 283.90,357.54Q294.72,345.42 294.72,325.09Q294.72,307.88 286.37,295.89Q278.03,283.90 262.26,278.42Q246.49,272.95 193.83,272.95Z"/>
+      <g id="biz-small" transform="translate(0 468.90) scale(1 0.85) translate(0 -468.90)">
+        <path id="biz-i" d="M477.45,439.53L477.45,57.36L554.61,57.36L554.61,439.53Z"/>
+        <path id="biz-z" d="M635.16,439.53L635.16,369.92L835.89,122.01L657.84,122.01L657.84,57.36L937.56,57.36L937.56,117.32L728.23,375.14L945.64,375.14L945.64,439.53Z"/>
+      </g>
+    </g>
+    <g id="kite-word" stroke-width="41.53">
+      <path id="kite-k" d="M45.77,957.23L45.77,686.98L100.33,686.98L100.33,806.99L210.58,686.98L283.95,686.98L182.19,792.24L289.48,957.23L218.87,957.23L144.58,830.40L100.33,875.57L100.33,957.23Z"/>
+      <g id="kite-small" transform="translate(0 978.00) scale(1 0.85) translate(0 -978.00)">
+        <path id="kite-i" d="M347.85,957.23L347.85,686.98L402.42,686.98L402.42,957.23Z"/>
+        <path id="kite-t" d="M547.07,957.23L547.07,732.69L466.88,732.69L466.88,686.98L681.65,686.98L681.65,732.69L601.64,732.69L601.64,957.23Z"/>
+        <path id="kite-e" d="M748.68,957.23L748.68,686.98L949.07,686.98L949.07,732.69L803.25,732.69L803.25,792.61L938.93,792.61L938.93,838.14L803.25,838.14L803.25,911.70L954.23,911.70L954.23,957.23Z"/>
+      </g>
+    </g>
   </g>
 </svg>
