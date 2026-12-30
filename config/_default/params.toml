@@ -1,11 +1,12 @@
 #################### default parameters ################################
 # favicon
-favicon = "images/sky-kite_resized.png"
+favicon = "images/sky-kite-square.png"
 # logo
-logo = "images/sky-kite.png"
+logo = "images/sky-kite-square.png"
 # use `px` or `x` with logo_width, example: "100px".
 # Note: logo_width is not work with .svg file
-logo_width = "152px"
+logo_width = "80px"
+logo_height = "80px"
 # if logo_webp set false, will not generate WEBP version of logo | default is true
 logo_webp = true
 # logo text will only show when logo is missing.
@@ -83,7 +84,7 @@ enableQQ = false # https://valine.js.org/en/configuration.html#enableQQ
 keywords = ["BizKite", "Hugo", "Gethugothemes", "Themefisher"]
 description = "This is meta description"
 author = "Gethugothemes"
-image = "images/logo.png"                                       # this image will be used as fallback if a page has no image of its own
+image = "images/sky-kite-square.png"                            # this image will be used as fallback if a page has no image of its own
 
 # matomo tracking: see https://matomo.org/
 [matomo]

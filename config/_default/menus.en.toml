@@ -70,6 +70,11 @@ hasChildren = true
   name = "Changelog"
   url = "changelog/"
 
+  [[main]]
+  parent = "Pages"
+  name = "Style"
+  url = "style/"
+
 # Footer menu
 [[footer]]
 name = "Faq"
