@@ -12,22 +12,22 @@
             </span>
           </button>
           <div id="job-apply" class="collapse disable-toogle">
-            <form method="POST" class="row shadow p-2 p-sm-4 mt-40" action="{{site.Params.contact_form_action}}">
+            <form method="POST" enctype="text/plain" class="row shadow p-2 p-sm-4 mt-40" action="{{site.Params.contact_form_action}}">
               <div class="form-group mb-20 col-md-6">
                 <label class="h6 font-weight-600 mb-2" for="fname">{{i18n "first_name"}}*</label>
-                <input class="form-control shadow-none" type="text" placeholder="Jack" id="fname" required>
+                <input class="form-control shadow-none" type="text" name="first_name" placeholder="Jack" id="fname" required>
               </div>
               <div class="form-group mb-20 col-md-6">
                 <label class="h6 font-weight-600 mb-2" for="lname">{{ i18n "last_name"}}*</label>
-                <input class="form-control shadow-none" type="text" placeholder="Barker" id="lname" required>
+                <input class="form-control shadow-none" type="text" name="last_name" placeholder="Barker" id="lname" required>
               </div>
               <div class="form-group mb-20 col-12">
                 <label class="h6 font-weight-600 mb-2" for="email">{{ i18n "mail"}}*</label>
-                <input class="form-control shadow-none" type="email" placeholder="jack@email.com" id="email" required>
+                <input class="form-control shadow-none" type="email" name="email" placeholder="jack@email.com" id="email" required>
               </div>
               <div class="form-group mb-20 col-12">
                 <label class="h6 font-weight-600 mb-2" for="currentCompany">{{ i18n "company"}}</label>
-                <input class="form-control shadow-none" type="text" placeholder="Squarespace" id="currentCompany">
+                <input class="form-control shadow-none" type="text" name="company" placeholder="Squarespace" id="currentCompany">
               </div>
               <div class="form-group mb-20 col-12">
                 <label class="h6 font-weight-600 mb-2" for="fileCV">{{i18n "cv"}}*</label>

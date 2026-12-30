@@ -54,6 +54,6 @@ featured_testimonial:
   quote : "“BizKite gives us the ease to have people hop in where they need to, to get to a customer resolution really quickly.”"
   image : "images/testimonials/01.jpg"
   video:
-    enable : true
+    enable : false
     video_embed_link : ""
 ---

@@ -18,7 +18,7 @@ pricing_card:
   yearly_price : "139"
   featured : false
   button_label : "Start Free Trial"
-  button_link : "#"
+  button_link : "contact"
   services:
   - "Track Reward Part Program"
   - "Design and prototype powerful"
@@ -33,7 +33,7 @@ pricing_card:
   yearly_price : "199"
   featured : true
   button_label : "Start Free Trial"
-  button_link : "#"
+  button_link : "contact"
   services:
   - "Track Reward Part Program"
   - "Design and prototype powerful"
@@ -48,7 +48,7 @@ pricing_card:
   yearly_price : "229"
   featured : false
   button_label : "Start Free Trial"
-  button_link : "#"
+  button_link : "contact"
   services:
   - "Track Reward Part Program"
   - "Design and prototype powerful"

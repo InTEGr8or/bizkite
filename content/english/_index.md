@@ -6,11 +6,11 @@ banner:
   content : "BizKite gives you the expertise to take your business to the next level in availability, reliability, and scale."
   image : "images/screenshots/banner-shot.png"
   video:
-    enable : true
+    enable : false
     video_embed_link : ""
   form:
     enable : true
-    form_acttion : "#"
+    form_action : "mailto:support@bizkite.co?subject=BizKite%20demo%20request"
     button_label : "Request Demo"
   # button:
   #   enable : true

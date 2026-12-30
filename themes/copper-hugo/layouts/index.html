@@ -36,9 +36,9 @@
 
         {{if .form.enable }}
         {{with .form }} 
-        <form action="{{.form_action}}" method="post" class="needs-validation mt-30" novalidate>
+        <form action="{{.form_action}}" method="post" enctype="text/plain" class="needs-validation mt-30" novalidate>
           <div class="input-group d-block d-sm-flex">
-            <input type="email" class="form-control bg-transparent" placeholder="name@email.com" required>
+            <input type="email" name="email" class="form-control bg-transparent" placeholder="name@email.com" required>
             <div class="input-group-append">
               <button type="submit" class="btn btn-primary has-icon ms-15">{{.button_label}}
                 <span class="icon"><svg width="32" height="32" viewBox="0 0 32 32" fill="none"

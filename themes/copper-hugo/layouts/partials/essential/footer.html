@@ -65,10 +65,10 @@
       <div class="col-lg-4 col-md-6">
         <div class="ps-0 ps-lg-4 mt-5 mt-lg-0">
           <h5 class="font-weight-600">{{ i18n "subscribe"}}</h5>
-          <form action="{{ .mailchimp_form_action }}" method="post" name="mc-embedded-subscribe-form" target="_blank"
+          <form action="{{ .mailchimp_form_action }}" method="post" enctype="text/plain" name="mc-embedded-subscribe-form"
             class="needs-validation mt-30">
             <div class="input-group">
-              <input type="email" class="form-control bg-gray" placeholder="Your email address" required>
+              <input type="email" name="email" class="form-control bg-gray" placeholder="Your email address" required>
               <div class="input-group-append ms-0">
                 <button type="submit" class="btn btn-primary rounded-0 rounded-end h-100" name="subscribe"><svg width="31" height="16"
                     viewBox="0 0 31 16" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -77,9 +77,6 @@
                       fill="white" />
                   </svg></button>
               </div>
-            </div>
-            <div style="position: absolute; left: -5000px;" aria-hidden="true">
-              <input type="text" name="{{ .mailchimp_form_name }}" tabindex="-1">
             </div>
           </form>
         </div>

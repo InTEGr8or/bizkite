@@ -26,7 +26,7 @@ pricing_table_info:
   yearly_content: "Lorem ipsum dolor sit amet confsectur justo massa."
   recomended: false
   button_label : "Free Trial"
-  button_link : "#"
+  button_link : "contact"
 
 - name: "Team"
   currency: "$"

@@ -19,7 +19,7 @@ mainSections = ["blog"]
 # image gallery shortcode
 image_gallery = true
 # contact form action
-contact_form_action = "#" # contact form works with [https://airform.io/] or [https://formspree.io]
+contact_form_action = "mailto:support@bizkite.co?subject=BizKite%20contact" # contact form works with [https://airform.io/] or [https://formspree.io]
 sms_consent_endpoint = "https://k4w4s3hjg3zs7vteq2e3uvjyze0mekzh.lambda-url.us-east-1.on.aws/"
 # google tag manager, see https://developers.google.com/tag-manager/
 google_tag_manager = "" # example: G-XXXXXXXXXX
@@ -43,11 +43,11 @@ greetings_to = "BizKite"
 [navigation_button_bordered]
 enable = true
 label = "Sign Up"
-link = ""
+link = "contact/"
 
-# Navigation button
+# Navigation button. Log In stays off: the site has no accounts.
 [navigation_button_linked]
-enable = true
+enable = false
 label = "Log In"
 link = ""
 
@@ -55,7 +55,7 @@ link = ""
 [subscription]
 enable = true
 # mailchimp subsciption
-mailchimp_form_action = "https://gmail.us4.list-manage.com/subscribe/post?u=463ee871f45d2d93748e77cad&amp;id=a0a2c6d074" # replace this url with yours
+mailchimp_form_action = "mailto:support@bizkite.co?subject=BizKite%20newsletter" # replace this url with yours
 mailchimp_form_name =  "b_463ee871f45d2d93748e77cad_a0a2c6d074"                                                           # replace this code with yours
 
 # Crisp Chat
