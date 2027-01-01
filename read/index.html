@@ -52,7 +52,8 @@ function play() {
   if (!text) { note("There is no text in this link."); return; }
   synth.cancel();
   const voice = voices.find(v => v.voiceURI === $("voice").value);
-  const pieces = text.match(/[^.?!\n]+[.?!]*/g) || [text];
+  // Android cuts off a long utterance, so no piece is longer than about 200 characters.
+  const pieces = (text.match(/[^.?!\n]+[.?!]*/g) || [text]).flatMap(s => s.match(/.{1,200}(\s|$)|.{1,200}/g) || []);
   const started = performance.now();
   pieces.map(s => s.trim()).filter(Boolean).forEach((piece, i) => {
     const say = new SpeechSynthesisUtterance(piece);
